@@ -15,4 +15,17 @@ Cada versão publica os instaladores com o número da versão no nome:
 | Linux x86_64 (AppImage) | `Tinindo-<versão>-x86_64.AppImage` |
 | Windows | `Tinindo-<versão>-Setup.exe` |
 
-Site oficial: https://tinindo-site.linconvidal.workers.dev/
+## Fontes correspondentes
+
+Cada versão publica, na mesma tag dos instaladores, os kits de fontes correspondentes com SHA-256, `release.json`, `SHA256SUMS` e instruções de verificação/religação:
+
+| Plataforma | Kit de fontes |
+| --- | --- |
+| Linux x86_64 | `tinindo-<versão>-linux-x86_64-sources.tar` |
+| macOS arm64 | `tinindo-<versão>-macosx-arm64-sources.tar` |
+| macOS x86_64 | `tinindo-<versão>-macosx-x86_64-sources.tar` |
+| Windows x86_64 | o kit correspondente será anexado junto ao instalador |
+
+Os kits contêm o material de terceiros, receitas e avisos aplicáveis; o código do aplicativo continua privado.
+
+Site oficial: https://tinindomusic.app/
