@@ -10,7 +10,8 @@ Cada versão publica os instaladores com o número da versão no nome:
 
 | Plataforma | Arquivo |
 | --- | --- |
-| macOS 15 ou superior | `Tinindo-<versão>-macOS.dmg` |
+| macOS 15 ou superior (Apple Silicon) | `Tinindo-<versão>-arm64.dmg` |
+| macOS 15 ou superior (Intel) | `Tinindo-<versão>-x86_64.dmg` |
 | Linux x86_64 (.deb) | `tinindo_<versão>_amd64.deb` |
 | Linux x86_64 (AppImage) | `Tinindo-<versão>-x86_64.AppImage` |
 | Windows | `Tinindo-<versão>-Setup.exe` |
