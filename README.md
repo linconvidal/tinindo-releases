@@ -24,7 +24,7 @@ Cada versão publica, na mesma tag dos instaladores, os kits de fontes correspon
 | Linux x86_64 | `tinindo-<versão>-linux-x86_64-sources.tar` |
 | macOS arm64 | `tinindo-<versão>-macosx-arm64-sources.tar` |
 | macOS x86_64 | `tinindo-<versão>-macosx-x86_64-sources.tar` |
-| Windows x86_64 | o kit correspondente será anexado junto ao instalador |
+| Windows x86_64 | `tinindo-<versão>-windows-x86_64-sources.tar` |
 
 Os kits contêm o material de terceiros, receitas e avisos aplicáveis; o código do aplicativo continua privado.
 
