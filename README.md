@@ -14,7 +14,7 @@ Cada versão publica os instaladores com o número da versão no nome:
 | macOS 15 ou superior (Intel) | `Tinindo-<versão>-x86_64.dmg` |
 | Linux x86_64 (.deb) | `tinindo_<versão>_amd64.deb` |
 | Linux x86_64 (AppImage) | `Tinindo-<versão>-x86_64.AppImage` |
-| Windows | `Tinindo-<versão>-Setup.exe` |
+| Windows | [Microsoft Store](https://apps.microsoft.com/detail/9P4W2PMWTPMP) ou `Tinindo-<versão>-Setup.exe` |
 
 ## Fontes correspondentes
 
